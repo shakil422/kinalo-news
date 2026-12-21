@@ -19,14 +19,16 @@ nav.main a:hover{background:rgba(0,0,0,.18);color:#fff}
 .ticker marquee{font-weight:600}
 .grid{display:grid;grid-template-columns:2fr 1fr;gap:22px;margin:18px 0}
 .lead{border-bottom:1px solid var(--line);padding-bottom:16px}
-.lead .thumb{height:320px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:64px;background:linear-gradient(135deg,#0b5d3b,#c8102e)}
+.lead .thumb{display:block;position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:8px;background:#eee}
+.lead .cat{display:inline-block;margin-top:12px}
 .cat{color:var(--red);font-weight:700;font-size:14px}
 .lead h1{font-size:34px;line-height:1.3;margin:8px 0}
 .meta{color:var(--muted);font-size:14px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:14px 0 26px}
-.card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
-.card .thumb{height:130px;display:flex;align-items:center;justify-content:center;font-size:44px;color:#fff}
-.card .body{padding:12px}
+.card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.card>a{display:flex;flex-direction:column;height:100%}
+.card .thumb{display:block;position:relative;overflow:hidden;aspect-ratio:16/9;flex:none;background:#eee}
+.card .body{padding:12px 14px 14px;background:#fff;flex:1;position:relative}
 .card h3{font-size:19px;line-height:1.4;margin:4px 0}
 .card p{color:#444;font-size:15px}
 h2.sec{font-size:24px;border-left:5px solid var(--red);padding-left:10px;margin:26px 0 6px}
@@ -41,15 +43,15 @@ footer a{display:block;padding:3px 0}
 .copy{text-align:center;border-top:1px solid #333;margin-top:20px;padding-top:14px;color:#999}
 .article{max-width:780px;margin:24px auto}
 .article h1{font-size:36px;line-height:1.3;margin:8px 0}
-.article .hero{height:300px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:72px;color:#fff;margin:16px 0}
+.article .hero{border-radius:8px;overflow:hidden;margin:16px 0;background:#eee}
 .article p{font-size:18px;margin:14px 0;text-align:justify}
 .share{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}
 .share a{background:#1877f2;color:#fff;padding:7px 16px;border-radius:20px;font-weight:600}
 .share a.wa{background:#25d366}.share a.tw{background:#141414}
 .adslot{border:2px dashed #ccc;color:#999;text-align:center;padding:26px;margin:20px 0;border-radius:8px;font-size:14px}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.logo{font-size:38px}.lead h1{font-size:26px}.article h1{font-size:28px}.lead .thumb{height:200px}}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.logo{font-size:38px}.lead h1{font-size:26px}.article h1{font-size:28px}.lead .thumb{aspect-ratio:16/9}}
 
-.thumb{overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.article .hero{height:auto;overflow:hidden;margin:16px 0 6px}
-.article .hero img{width:100%;height:auto;display:block;border-radius:8px}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.article .hero{margin:16px 0 6px}
+.article .hero img{width:100%;height:auto;display:block}
 .imgcap{color:var(--muted);font-size:14px;margin:4px 0 14px}
