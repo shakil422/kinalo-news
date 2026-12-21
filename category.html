@@ -17,7 +17,7 @@ document.getElementById('cat-title').textContent=cat;
 document.title=cat+' | কিনালো নিউজ';
 const items=DATA.filter(a=>a.cat===cat);
 document.getElementById('cat-cards').innerHTML=items.length?items.map(a=>
-`<article class="card"><a href="articles/${a.slug}.html"><div class="thumb" style="background:${a.col}">${a.emo}</div>
+`<article class="card"><a href="articles/${a.slug}.html"><div class="thumb"><img src="assets/img/${a.slug}.webp" alt="${a.title}" loading="lazy"></div>
 <div class="body"><span class="cat">${a.cat}</span><h3>${a.title}</h3><p>${a.summ}</p></div></a></article>`).join('')
 :'<p>এই বিভাগে শীঘ্রই সংবাদ আসছে।</p>';</script><footer><div class="wrap"><div class="cols">
 <div><h4>কিনালো নিউজ</h4><p>বাংলাদেশ ও বিশ্বের সংবাদ, ইতিহাস, শিক্ষা ও প্রযুক্তির নির্ভরযোগ্য খবর।</p></div>

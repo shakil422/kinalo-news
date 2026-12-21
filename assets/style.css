@@ -48,3 +48,8 @@ footer a{display:block;padding:3px 0}
 .share a.wa{background:#25d366}.share a.tw{background:#141414}
 .adslot{border:2px dashed #ccc;color:#999;text-align:center;padding:26px;margin:20px 0;border-radius:8px;font-size:14px}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.logo{font-size:38px}.lead h1{font-size:26px}.article h1{font-size:28px}.lead .thumb{height:200px}}
+
+.thumb{overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.article .hero{height:auto;overflow:hidden;margin:16px 0 6px}
+.article .hero img{width:100%;height:auto;display:block;border-radius:8px}
+.imgcap{color:var(--muted);font-size:14px;margin:4px 0 14px}
