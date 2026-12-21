@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kinalo-news.pages.dev/sitemap.xml

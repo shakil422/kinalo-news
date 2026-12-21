@@ -1,0 +1,7 @@
+# কিনালো নিউজ (Kinalo News)
+
+> Bengali news portal by Kinalo: national, politics, international, sports, entertainment, technology, education and history news from Bangladesh.
+
+## Pages
+- [Home](https://kinalo-news.pages.dev/)
+- [About](https://kinalo-news.pages.dev/about.html)
