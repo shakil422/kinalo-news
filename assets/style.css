@@ -55,3 +55,10 @@ footer a{display:block;padding:3px 0}
 .article .hero{margin:16px 0 6px}
 .article .hero img{width:100%;height:auto;display:block}
 .imgcap{color:var(--muted);font-size:14px;margin:4px 0 14px}
+
+.langswitch a{color:#ffd9de;font-weight:600}.langswitch b{color:#fff}
+.article .lead-para{font-size:20px;font-weight:600;line-height:1.7}
+.article h2.subhead{font-size:24px;margin:26px 0 4px;line-height:1.4}
+.keyfacts{background:#fff5f6;border:1px solid #f3c2ca;border-left:5px solid var(--red);border-radius:8px;padding:16px 20px;margin:20px 0}
+.keyfacts h2{font-size:20px;color:var(--red);margin-bottom:8px}
+.keyfacts ul{padding-left:20px}.keyfacts li{font-size:17px;margin:6px 0;line-height:1.6}

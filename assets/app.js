@@ -4,5 +4,6 @@ const months=['জানুয়ারি','ফেব্রুয়ারি',
 document.addEventListener('DOMContentLoaded',()=>{
  const d=new Date(),el=document.getElementById('bn-date');
  if(el)el.textContent=`${days[d.getDay()]}, ${bn(d.getDate())} ${months[d.getMonth()]} ${bn(d.getFullYear())}`;
+ const ee=document.getElementById('en-date');if(ee)ee.textContent=d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
  document.querySelectorAll('.yr').forEach(e=>e.textContent=bn(d.getFullYear()));
 });
