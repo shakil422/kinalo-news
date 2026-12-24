@@ -157,6 +157,10 @@ def render(items, lang, now):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{heading} — Kinalo News">
+<link rel="canonical" href="https://kinalo-news.pages.dev/{'' if bn else 'en/'}auto.html"><link rel="alternate" hreflang="bn" href="https://kinalo-news.pages.dev/auto.html"><link rel="alternate" hreflang="en" href="https://kinalo-news.pages.dev/en/auto.html"><link rel="alternate" hreflang="x-default" href="https://kinalo-news.pages.dev/auto.html">
+<meta property="og:title" content="{title}"><meta property="og:description" content="{heading} — Kinalo News"><meta property="og:type" content="website"><meta property="og:url" content="https://kinalo-news.pages.dev/{'' if bn else 'en/'}auto.html"><meta property="og:site_name" content="কিনালো নিউজ">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title}">
+<link rel="icon" href="{'../' if not bn else ''}assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{css}"></head><body>
 <header class="masthead"><div class="wrap"><a href="{home}"><div class="logo">কিনালো <span>নিউজ</span></div></a>
