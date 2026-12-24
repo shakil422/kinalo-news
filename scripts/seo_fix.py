@@ -48,12 +48,16 @@ def counterpart(rel):
 def url_of(rel):
     if rel == "index.html": return BASE + "/"
     if rel == "en/index.html": return BASE + "/en/"
-    return f"{BASE}/{rel}"
+    return f"{BASE}/{rel[:-5] if rel.endswith('.html') else rel}"
 
 def process(rel):
     path = os.path.join(ROOT, rel)
     text = open(path, encoding="utf-8", errors="ignore").read()
     orig = text
+    # Cloudflare Pages redirects .html -> clean URL; canonical/sitemap must match
+    head, sep, body = text.partition("</head>")
+    head = re.sub(r"(https://kinalo-news\.pages\.dev/[^\"']*?)\.html(?=[\"'])", r"\1", head)
+    text = head + sep + body
     is_en = rel.startswith("en/")
     is_article = "/articles/" in ("/" + rel)
     url = url_of(rel)
